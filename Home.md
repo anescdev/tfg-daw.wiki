@@ -10,7 +10,8 @@ En las diferentes secciones de la wiki se irá documentando cada parte del proye
     1. **Diseño de la interfaz**
     2. **Modelado de los datos**
     3. **Modelado del sistema**
-5. **Recursos**
+5. **Pruebas de software**
+6. **Recursos**
     1. **Recursos software**
     2. **Recursos hardware**
-6. **Planificación temporal**
+7. **Planificación temporal**
