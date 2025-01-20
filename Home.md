@@ -1,3 +1,1 @@
-# Proyecto Integrado: Desarrollo de Aplicaciones Web 
-Curso: 2024-2025
-I.E.S. Gran Capitán
+Mi proyecto integrado será documentado usando GitHub Wiki ya que me permite usar toda la potencia de GitHub y referenciar partes 
