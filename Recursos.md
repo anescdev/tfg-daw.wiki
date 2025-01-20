@@ -1,0 +1,2 @@
+## Recursos software
+## Recursos hardware
