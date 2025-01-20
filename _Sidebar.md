@@ -1,1 +1,8 @@
+[Inicio](wiki)
 [Introducción](wiki/Introducción)
+[Solución al problema](wiki/Solución al problema)
+[Análisis del requisitos del software](wiki/Análisis del requisitos del software)
+[Diseño de software](wiki/Diseño de software)
+[Pruebas de software](wiki/Pruebas de software)
+[Recursos](wiki/Recursos)
+[Planificación temporal](wiki/Planificación temporal)
