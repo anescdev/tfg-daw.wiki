@@ -1,4 +1,4 @@
-[Inicio](wiki)
+[Inicio](/)
 
 [Introducción](Introducción)
 
