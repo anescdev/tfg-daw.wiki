@@ -5,3 +5,5 @@ Este requisito se trata de un gestor de elementos audiovisuales con el fin de po
 Las fuentes de los elementos de Internet se han barajado las siguientes opciones:
 * Poder obtenerlos de fuentes conocidas ofreciendo así por defecto un amplio catálogo de elementos que ya existe.
 * Crear una base de datos propia donde ofrecer a los usuarios elementos audiovisuales alimentada por estos mismos.
+
+Este requisito no es que sea algo que corra prisa para la aplicación pero si es algo que una vez estuvieran hechas la funcionalidades básicas empezaría a desarrollarlas, pero me ha parecido un buen momento para desarrollarlo ya que me parece lo suficientemente interesante pero con un nivel de complejidad adecuado para hacer por lo menos una versión funcional para el Proyecto Ingregrado del Ciclo de Desarrollo de Aplicaciones Web.
