@@ -1,5 +1,2 @@
-## Análisis
-asd
-
 ## Requisitos
 asd
