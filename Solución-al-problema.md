@@ -1,1 +1,3 @@
-Esta base de datos de elementos audiovisuales tendrá como objetivo ofrecer a los usuarios de la aplicación una biblioteca de elementos gratuitos que la comunidad ha creado y publicado para su uso libre, entre estos están imágenes, fuentes tipográficas, audios, etc. Además de poder subir nuevos elementos por medio de una web para gestionar los elementos que sube el usuario.
+Al problema anteriormente presentado se ha propuesto la siguiente solución, una base de datos en la red que recogerá los diferentes elementos audiovisuales y los ofrecerá a los usuarios gratuitamente sin necesidad de registrarse (para obtenerlo) ni pagar nada. 
+
+Para subir los diferentes elementos para dar crédito al que crea y sube los elementos, se necesitará una cuenta de usuario...
