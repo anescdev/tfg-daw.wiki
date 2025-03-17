@@ -1,3 +1,0 @@
-Al problema anteriormente presentado se ha propuesto la siguiente solución, una base de datos en la red que recogerá los diferentes elementos audiovisuales y los ofrecerá a los usuarios gratuitamente sin necesidad de registrarse (para obtenerlo) ni pagar nada. 
-
-Para subir los diferentes elementos para dar crédito al que crea y sube los elementos, se necesitará una cuenta de usuario...
