@@ -2,9 +2,10 @@ Bienvenid@ a la memoria del Proyecto Integrado "El Mondongo".
 
 En las diferentes secciones de la wiki se irá documentando cada parte del proyecto. Las cuales son:
 1. **Introducción**: Explico el problema que intenta solucionar mi software.
-2. **Solución al problema**: Explicamos la solución al problema que anteriormente se ha indicado
-3. **Análisis del requisitos del software**: Análisis de la solución del problema
+3. **Análisis del requisitos del software**: Análisis del software que soluciona el problema
     1. **Requisitos**
+        1. **Requisitos funcionales**
+        2. **Requisitos no funcionales**
 4. **Diseño del software**
     1. **Diseño de la interfaz**
     2. **Modelado de los datos**
