@@ -29,6 +29,6 @@ Los requisitos no funcionales es lo contrario a los funcionales, son requisitos 
 
 #### Copias de seguridad de los elementos
 
-#### API para su implementación en software
+#### API para su implementación en software externo
 
 ### Tecnologías usadas
