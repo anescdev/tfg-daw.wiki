@@ -1,13 +1,15 @@
-[Inicio](.)
+1. [Inicio](.)
 
-[Introducción](Introducción)
+2. [Introducción](Introducción)
 
-[Análisis del requisitos del software](Análisis%20del%20requisitos%20del%20software)
+3. [Análisis de requisitos del software](Análisis%20del%20requisitos%20del%20software)
+    1. [Requisitos funcionales](Requisitos%20funcionales)
+    2. [Requisitos no funcionales](Requisitos%20no%20funcionales)
 
-[Diseño de software](Diseño%20de%20software)
+4. [Diseño de software](Diseño%20de%20software)
 
-[Pruebas de software](Pruebas%20de%20software)
+5. [Pruebas de software](Pruebas%20de%20software)
 
-[Recursos](Recursos)
+6. [Recursos](Recursos)
 
-[Planificación temporal](Planificación%20temporal)
+7. [Planificación temporal](Planificación%20temporal)
