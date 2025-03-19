@@ -6,6 +6,7 @@ En las diferentes secciones de la wiki se irá documentando cada parte del proye
     1. **Requisitos**
         1. **Requisitos funcionales**
         2. **Requisitos no funcionales**
+    2. **Tecnologías usadas**
 4. **Diseño del software**
     1. **Diseño de la interfaz**
     2. **Modelado de los datos**
