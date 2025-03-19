@@ -16,6 +16,8 @@ De los usuarios por ahora necesitamos guardar el correo electrónico, el nombre 
 
 La validación de cuentas se realizará por correo electrónico pero no es algo que sea necesario para el funcionamiento básico del servicio por lo que no es prioritario y se realizará si sobra tiempo.
 
+Los usuarios podrán modificar su perfil excepto su nombre de usuario (ya que es único en todo el sistema) y dos usuarios distintos no podrán utilizar el mismo correo electrónico.
+
 #### Búsqueda de elementos audiovisuales
 Para ayudar al usuario a encontrar entre todos los elementos que el servicio ofrecerá se incorporará una funcionalidad de búsqueda que permita encontrar los elementos de la forma más sencilla.
 
@@ -36,6 +38,19 @@ Para descargar los elementos se proporcionará al usuario dos métodos para ello
 El objetivo de esto es ofrecer a los usuarios del servicio una forma sencilla de gestionar los elementos que estos suban a la biblioteca, permitiendo subir los elementos, borrarlos y ocultarlos.
 
 #### Interfaz web para gestión de recursos
+
+Se ofrecerá al usuario una interfaz web que permita realizar todo los requisitos anteriores de la forma mas sencilla e intuitiva.
+
+Las pantallas que ofrecerá la interfaz web son las siguientes: 
+* Pantalla inicial.
+* Pantalla de resultados de búsqueda.
+* Pantalla de detalles del elemento específico.
+* Pantalla de inicio / registro de usuario.
+* Pantalla de perfil del usuario.
+* Pantalla de subida de elementos audiovisuales.
+* Pantalla de gestión de elementos audiovisuales.
+
+En el apartado de Diseño de interfaz se mostrará el como se ven las pantallas, incluyendo la disposición base de los elementos.
 
 ### Requisitos no funcionales
 
