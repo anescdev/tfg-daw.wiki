@@ -5,7 +5,7 @@ Los elementos aunque tendrán en común varias propiedades, es muy importante qu
 Se ha decidido que el servicio web sea empaquetada en un contenedor ligero, consiguiendo así portabilidad y la capacidad de desplegar diferentes instancias de esta de forma sencilla.
 
 # Guardar los elementos en la red
-
+Para almacenar los ficheros, tras barajar una serie de posibilidades, he optado usar la nube para guardar los ficheros que se van subiendo. Más específicamente he optado por las soluciones de almacenamiento de archivos, mas adelante explicaré cuál de todas las opciones disponible usaré y por qué.
 
 # Copias de seguridad de los elementos
 Como los problemas están a la orden del día, puede ocurrir que en cualquier momento por "x" o por "y" se pierda el contenido de la base de datos por lo que el servicio deberá de tener un sistema para que en caso de que ocurra esto, pueda restaurar los archivos y recuperar todos los que se pueda.
