@@ -7,11 +7,10 @@ Se ha decidido que el servicio web sea empaquetada en un contenedor ligero, cons
 # Guardar los elementos en la red
 
 
-
 # Copias de seguridad de los elementos
 Como los problemas están a la orden del día, puede ocurrir que en cualquier momento por "x" o por "y" se pierda el contenido de la base de datos por lo que el servicio deberá de tener un sistema para que en caso de que ocurra esto, pueda restaurar los archivos y recuperar todos los que se pueda.
 
 # API para su implementación en software externo
 Llegados a este punto nuestro servicio web ya tiene diferentes funcionalidades pero nos olvidamos de que necesitamos acceder a estas de alguna forma.
 
-Con el fin de que cualquier aplicación interesada en nuestro servicio pueda implementarlo dentro de esta, se proporcionará una API REST que permitirá trabajar con los datos de la mejor forma posible.
+Con el fin de que cualquier aplicación interesada en nuestro servicio pueda implementarlo dentro de esta, se proporcionará una API REST que permitirá interactuar con el servicio web.
