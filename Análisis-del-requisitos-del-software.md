@@ -14,3 +14,5 @@ Los [requisitos funcionales](Requisitos%20funcionales) son los que afecta direct
 Los [requisitos no funcionales](Requisitos%20no%20funcionales) es lo contrario a los funcionales, son requisitos del software donde el usuario no tiene interacción directa con el servicio, por ejemplo las copias de seguridad de los elementos, donde guarda los elementos, la clasificación interna de estos (tipo de elementos).
 
 ### Tecnologías usadas
+
+* Azure Files: Servicio de almacenamiento en la nube
