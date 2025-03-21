@@ -37,6 +37,7 @@ Las pantallas que ofrecerá la interfaz web son las siguientes:
 * Pantalla de inicio / registro de usuario.
 * Pantalla de perfil del usuario.
 * Pantalla de subida de elementos audiovisuales.
+* Pantalla de cesta de elementos 
 * Pantalla de gestión de elementos audiovisuales.
 
 En el apartado de Diseño de interfaz se mostrará el como se ven las pantallas, incluyendo la disposición base de los elementos.
